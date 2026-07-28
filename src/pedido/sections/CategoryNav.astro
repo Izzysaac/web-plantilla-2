@@ -1,66 +1,12 @@
 ---
 const { categorias } = Astro.props;
 
-// 🔹 Grupos hardcodeados
-const GRUPOS = {
-    bebidas: [
-        'Ensaladas Gelattos',
-        'Copas de Helado',
-        'Otras Delicias',
-        'Bebidas'
-    ],
-    comidas: [
-        'Hamburgesas',
-        'Patacones',
-        'Salchipapas',
-        'Hot Dog',
-        'Sandwiches',
-        'Picadas',
-        'Menú Infantil'
-    ]
-};
 
-// 🔹 Grupo activo (default)
-const activeGroup = "bebidas";
-
-// 🔹 Filtrado
-const categoriasFiltradas = categorias.filter(cat =>
-    GRUPOS[activeGroup].includes(cat)
-);
 
 ---
 
-<div id="menuGroupsContainer" class="sticky top-0 z-10 bg-(--text-brand)">
-<!-- 🔘 Botones de grupo -->
-    <div class="menu-groups flex items-center justify-center text-lg" >
-        <button data-group="bebidas" class="group-btn active">
-            Helados y Bebidas
-        </button>
-        <button data-group="comidas" class="group-btn">
-            Comidas Rápidas
-        </button>
-    </div>
-<!-- 📌 NavMenu -->
-    <nav id="navMenu" class="category-nav max-w-200 sm:top-0!" aria-label="Categorías del menú">
-        <ul class="m-0 flex gap-0">
-            {
-                categoriasFiltradas.map((categoria: string) => (
-                    <li>
-                        <button
-                        data-category={categoria}
-                        data-scroll
-                        >
-                            {categoria}
-                        </button>
-                        <div class="linea" />
-                    </li>
-                ))
-            }
-        </ul>
-    </nav>
-</div>
 
-<!-- <nav id="navMenu" class="category-nav max-w-200 sm:top-0!" aria-label="Categorías del menú">
+<nav id="navMenu" class="category-nav max-w-200 top-0 sticky z-10 bg-(--background-color)" aria-label="Categorías del menú">
     <ul class="m-0 flex gap-0">
         {
             categorias.map((categoria: string) => (
@@ -76,7 +22,7 @@ const categoriasFiltradas = categorias.filter(cat =>
             ))
         }
     </ul>
-</nav> -->
+</nav>
 
 <style is:global>
     .category-nav {
@@ -161,4 +107,4 @@ const categoriasFiltradas = categorias.filter(cat =>
     }
 </style>
 
-<script src="src/scripts/menu/newNavigation.js"></script>
+<script src="src/scripts/menu/navigation.js"></script>

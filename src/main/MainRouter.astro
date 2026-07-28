@@ -2,13 +2,15 @@
 import MainDefault from "@main/template/MainPage.astro";
 import MainBgImage from "@main/template/BgImgPage.astro";
 import MainGellatos from "@main/template/GellatosPage.astro";
+import MainTNT from "@main/template/TNTPage.astro";
 
 const { tenant, data } = Astro.props;
 
 const mains = {
     default: MainDefault,
     "bg-image": MainBgImage,
-    "gellatos": MainGellatos
+    "gellatos": MainGellatos,
+    "tnt": MainTNT
 };
 
 const TenantMain = mains[tenant.layout.mainLayout] ?? MainDefault;
@@ -16,4 +18,3 @@ const TenantMain = mains[tenant.layout.mainLayout] ?? MainDefault;
 ---
 
 <TenantMain {...data} tenant={tenant} />
-
