@@ -101,9 +101,9 @@ const { userRatingCount, rating, reviewsUrl, reviews, style } = Astro.props;
     }
     {
         (style == "classic") && 
-            <header id="google-reviews" class="pointer-events-auto mb-2 flex flex-col items-center border-b-2 border-b-white pb-2">
+            <header id="google-reviews" class="pointer-events-auto mb-2 flex flex-col items-center border-b-2 border-b-(--on-brand) pb-2">
                 <h2 class="text-xl flex flex-col items-center justify-center text-center">
-                    <span class="text-title text-white text-4xl">Nuestras</span>
+                    <span class="text-title text-(--on-brand) text-4xl">Nuestras</span>
                     <span class="text-(--accent) text-bold text-2xl"> Reseñas </span>
                 </h2>
                 <p class="h-fit flex gap-1 items-center justify-center text-center text-(--accent) mt-2 font-semibold text-base">

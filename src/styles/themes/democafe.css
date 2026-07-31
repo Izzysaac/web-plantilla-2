@@ -1,0 +1,48 @@
+html[data-theme="democafe"] {
+
+    /* Base */
+    --brand: #412b19;
+    --on-brand: white;
+
+    --accent: #6F4E37;
+    --on-accent: white;
+
+
+    --background-color: var(--brand);
+
+    --neutral-0: #f3f3f3;
+    --neutral-10: #ffffffdf;
+    --neutral-20: #ffffff80;
+
+    --neutral-200: #292929c2;
+    --neutral-500: #292929;
+    --neutral-900: #090909;
+
+    /* Main */
+    --main-text: var(--on-brand);
+    --main-background: var(--brand);
+    --main-buttons: var(--accent);
+    --main-buttons-text: var(--on-accent);
+
+    /* App */
+    --color-background: var(--background-color);
+    --color-text: var(--on-brand);
+    --color-border: hsl(from var(--text-brand) h s 50%);
+
+    /* Acciones */
+    --color-primary: var(--accent);
+    --color-on-primary: var(--neutral-0);
+    --color-secondary: var(--accent);
+    --color-on-secondary: var(--neutral-0);
+    --color-active-secondary: oklch(from var(--brand) calc(l + 0.15) c h);
+
+    /* Menu Navigation */
+    --color-navmenu-category: var(--neutral-900);
+    --color-navmenu-active:  var(--neutral-900);
+
+    /* Badges */
+    --bg-badge: var(--accent);
+    --text-badge: #000000;
+
+    /* Button List */
+}
