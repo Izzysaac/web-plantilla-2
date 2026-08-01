@@ -1,10 +1,10 @@
-html[data-theme="darkitchen"] {
+html[data-theme="demodarkitchen"] {
 
     /* Base */
-    --brand: rgb(240, 240, 240);
-    --on-brand: black;
+    --brand: black;
+    --on-brand: rgb(255, 255, 255);
 
-    --accent: red;
+    --accent: darkorange;
     --on-accent: white;
 
 

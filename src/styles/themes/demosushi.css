@@ -1,10 +1,10 @@
 html[data-theme="demosushi"] {
 
     /* Base */
-    --brand: rgb(240, 240, 240);
-    --on-brand: black;
+    --brand: #113234;
+    --on-brand: rgb(255, 255, 255);
 
-    --accent: red;
+    --accent: #c26137;
     --on-accent: white;
 
 
